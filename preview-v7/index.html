@@ -1,0 +1,158 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#112529">
+<meta name="description" content="Lucas Mateus da Silva, Psicólogo CRP 01/29651. Psicoterapia exclusivamente online, formação em Psicologia pela UnB e pós-graduação em andamento pela PUCPR.">
+<meta property="og:title" content="Lucas Mateus da Silva | Psicoterapia online">
+<meta property="og:description" content="Um espaço para entender sua história e viver com mais presença e sentido.">
+<title>Lucas Mateus da Silva — Psicólogo | Terapia Online</title>
+<link rel="stylesheet" href="styles.css?v=7">
+<script src="script.js?v=7" defer></script>
+<noscript><style>@media(max-width:860px){.site-header nav{display:flex;position:static;box-shadow:none;flex-wrap:wrap;gap:8px;padding:0}.header-row{flex-wrap:wrap;padding-block:12px}.menu-toggle{display:none}}.map-tabs,.process-tabs,.step-progress,.contact-console fieldset,.message{display:none!important}.map-panels article,.process-panels article{border-bottom:1px solid #a5c8b7;padding-bottom:20px}</style></noscript>
+</head>
+<body>
+<a class="skip" href="#conteudo">Pular para o conteúdo</a>
+<header class="site-header" id="topo">
+ <div class="container header-row">
+  <a href="#inicio" class="brand" aria-label="Lucas Mateus da Silva, início"><span class="brand-symbol" aria-hidden="true"><i></i><i></i><i></i></span><span><strong>Lucas Mateus da Silva</strong><small>Psicólogo · CRP 01/29651</small></span></a>
+  <button class="menu-toggle" aria-label="Abrir menu" aria-controls="navigation" aria-expanded="false" type="button"><i></i><i></i></button>
+  <nav id="navigation" aria-label="Navegação principal"><a href="#inicio" aria-current="location">Início</a><a href="#mapa">Psicoterapia</a><a href="#sobre">Sobre mim</a><a href="#processo">Como funciona</a><a href="#duvidas">Dúvidas</a></nav>
+  <a class="header-action" href="#contato">Conversar <span aria-hidden="true">↗</span></a>
+ </div><div class="reading-progress" aria-hidden="true"><i></i></div>
+</header>
+<main id="conteudo">
+ <section class="hero" id="inicio" aria-labelledby="hero-title">
+  <div class="hero-ambient" aria-hidden="true"><canvas id="hero-path" width="1600" height="760"></canvas></div>
+  <div class="container hero-content">
+   <div class="hero-copy">
+    <p class="available"><span class="status-dot" aria-hidden="true"></span> Psicoterapia exclusivamente online</p>
+    <h1 id="hero-title">Cada caminho<br>tem seu <em>ritmo.</em></h1>
+    <p class="hero-description">Um espaço para compreender a sua história, reconhecer o que importa e viver com mais presença e sentido.</p>
+    <div class="hero-actions"><a class="primary" href="#contato">Conversar sobre terapia <span aria-hidden="true">↗</span></a><a class="secondary guide-launch" href="#mapa">Por onde começar? <span aria-hidden="true">→</span></a></div>
+    <div class="hero-identity"><div><span>Psicólogo</span><strong>CRP 01/29651</strong></div><a href="https://cadastro.cfp.org.br/pesquisa-cn.html" target="_blank" rel="noopener noreferrer">Consultar registro oficial <span aria-hidden="true">↗</span></a></div>
+   </div>
+   <figure class="portrait">
+    <div class="portrait-frame"><img src="lucas-sobre.jpeg" alt="Lucas Mateus sentado à mesa e olhando para a câmera" width="1067" height="1600" fetchpriority="high"></div>
+    
+    <figcaption><a href="#sobre" aria-label="Conhecer o psicólogo Lucas Mateus">Conheça o profissional <span aria-hidden="true">↗</span></a></figcaption>
+   </figure>
+  </div>
+  <div class="container hero-dock" aria-label="Formação profissional">
+   <div><span class="dock-label">FORMAÇÃO</span><strong>Universidade de Brasília</strong><small>Graduação em Psicologia</small></div>
+   <div><span class="dock-label">EM ANDAMENTO</span><strong>PUCPR</strong><small>Pós-graduação em Terapias Contextuais</small></div>
+   <a href="#sobre" class="dock-more">Conheça minha trajetória <span aria-hidden="true">↗</span></a>
+  </div> 
+ </section>
+ <section id="mapa" class="section map-section" aria-labelledby="map-title">
+  <div class="container">
+   <div class="section-heading"><div><p class="eyebrow">PSICOTERAPIA</p><h2 id="map-title">Há mais de um <em>caminho.</em></h2></div><p>Escolha um tema para conhecer possíveis caminhos de conversa. Você não precisa dar respostas ou contar nada pessoal.</p></div>
+   <div class="map-experience">
+    <div class="map-menu">
+     <h3>Explore um tema</h3>
+     <div role="tablist" aria-label="Temas da psicoterapia" class="map-tabs" aria-orientation="vertical">
+      <button role="tab" type="button" id="tab-emocoes" aria-selected="true" aria-controls="panel-emocoes" data-theme="emocoes"><span class="theme-symbol theme-emocoes" aria-hidden="true">∿</span><span>Emoções e ansiedade</span><span class="arrow" aria-hidden="true">→</span></button>
+      <button role="tab" type="button" id="tab-relacoes" aria-selected="false" aria-controls="panel-relacoes" data-theme="relacoes" tabindex="-1"><span class="theme-symbol theme-relacoes" aria-hidden="true">∞</span><span>Relações e limites</span><span class="arrow" aria-hidden="true">→</span></button>
+      <button role="tab" type="button" id="tab-rotina" aria-selected="false" aria-controls="panel-rotina" data-theme="rotina" tabindex="-1"><span class="theme-symbol theme-rotina" aria-hidden="true">≋</span><span>Rotina e estresse</span><span class="arrow" aria-hidden="true">→</span></button>
+      <button role="tab" type="button" id="tab-valores" aria-selected="false" aria-controls="panel-valores" data-theme="valores" tabindex="-1"><span class="theme-symbol theme-valores" aria-hidden="true">✳</span><span>Valores e autoconhecimento</span><span class="arrow" aria-hidden="true">→</span></button>
+     </div>
+     <p class="privacy-hint"><span aria-hidden="true">◌</span> Sua escolha não é enviada nem armazenada.</p>
+    </div>
+    <div class="map-display" data-theme="emocoes">
+     <div class="map-art" aria-hidden="true"><canvas id="mind-art" width="650" height="650"></canvas><div class="art-fallback"></div></div>
+     <div class="map-panels">
+      <article role="tabpanel" tabindex="0" id="panel-emocoes" aria-labelledby="tab-emocoes"><p class="panel-label">Emoções e ansiedade</p><h3>O que estou<br><em>sentindo?</em></h3><p>Olhar para preocupações, inseguranças e experiências difíceis, considerando sua história e as circunstâncias em que acontecem.</p><a href="#processo" class="inline-link">Entenda como é a terapia <span aria-hidden="true">↗</span></a></article>
+      <article role="tabpanel" tabindex="0" id="panel-relacoes" aria-labelledby="tab-relacoes"><p class="panel-label">Relações e limites</p><h3>Como me relaciono<br><em>com os outros?</em></h3><p>Refletir sobre comunicação, vínculos, limites e formas de estar presente nas relações que fazem parte da sua vida.</p><a href="#processo" class="inline-link">Entenda como é a terapia <span aria-hidden="true">↗</span></a></article>
+      <article role="tabpanel" tabindex="0" id="panel-rotina" aria-labelledby="tab-rotina"><p class="panel-label">Rotina e estresse</p><h3>Como lido com<br><em>tantas demandas?</em></h3><p>Conversar sobre sobrecarga, pressões do dia a dia, hábitos e modos de se relacionar com os desafios da rotina.</p><a href="#processo" class="inline-link">Entenda como é a terapia <span aria-hidden="true">↗</span></a></article>
+      <article role="tabpanel" tabindex="0" id="panel-valores" aria-labelledby="tab-valores"><p class="panel-label">Valores e autoconhecimento</p><h3>O que importa<br><em>para mim?</em></h3><p>Explorar valores, padrões de comportamento e escolhas, sem precisar definir tudo de uma vez ou ter respostas prontas.</p><a href="#processo" class="inline-link">Entenda como é a terapia <span aria-hidden="true">↗</span></a></article>
+     </div>
+     <button class="motion-button" type="button" aria-pressed="false" hidden><span aria-hidden="true">Ⅱ</span> Pausar movimento</button>
+    </div>
+   </div>
+   <p class="section-note">Os temas são uma forma de conhecer o trabalho, não uma avaliação psicológica ou diagnóstico.</p>
+  </div>
+ </section>
+ <section id="sobre" class="section about-section" aria-labelledby="about-title">
+  <div class="container">
+   <div class="section-heading"><div><p class="eyebrow">CONHEÇA O LUCAS</p><h2 id="about-title">Ciência. Escuta.<br><em>Humanidade.</em></h2></div><p>O encontro com um profissional começa pela confiança e pela compreensão da sua formação.</p></div>
+   <div class="about-grid">
+    <figure class="about-image"><img src="lucas-perfil.jpeg" alt="Lucas Mateus lendo junto a uma janela" width="1067" height="1600" loading="lazy"><figcaption>Lucas Mateus da Silva<br><strong>Psicólogo · CRP 01/29651</strong></figcaption></figure>
+    <div class="about-main"><p class="bio-intro">Olá, sou o Lucas.</p><p>Sou psicólogo formado pela Universidade de Brasília (UnB) e pós-graduando em Terapias Cognitivo-Comportamentais Contextuais pela PUCPR.</p><p>Meu trabalho parte de uma escuta acolhedora, considerando suas particularidades, história e valores, com intervenções orientadas por evidências e objetivos construídos em conjunto.</p>
+     <div class="registry"><span><small>REGISTRO PROFISSIONAL</small><strong>CRP 01/29651</strong></span><a href="https://cadastro.cfp.org.br/pesquisa-cn.html" target="_blank" rel="noopener noreferrer">Consultar no CFP <span aria-hidden="true">↗</span></a></div>
+    </div>
+    <div class="qualification"><small>UNIVERSIDADE DE BRASÍLIA</small><h3>Psicologia</h3><p>Graduação concluída em 2025.</p></div>
+    <div class="qualification qual-alt"><small>PUCPR</small><h3>Terapias Cognitivo-Comportamentais Contextuais</h3><p>Pós-graduação em andamento.</p></div>
+    <details class="trajectory"><summary>Formação e trajetória completa <span aria-hidden="true">+</span></summary><div class="trajectory-grid"><article><small>2023–2024 · GIPSE</small><h3>Estágio em psicoterapia</h3><p>Acompanhamento individual e familiar, manejo emocional e estratégias de enfrentamento.</p></article><article><small>2023–2024 · CEAN</small><h3>Psicologia escolar</h3><p>Participação em intervenções voltadas ao bem-estar de estudantes.</p></article><article><small>UnB · Extensão</small><h3>Trilhas para Bem Viver</h3><p>Oficinas de comunicação não violenta e atividades de promoção do bem-estar.</p></article></div></details>
+   </div>
+  </div>
+ </section>
+ <section class="section process-section" id="processo" aria-labelledby="process-title">
+  <div class="container">
+   <div class="section-heading"><div><p class="eyebrow">ATENDIMENTO ONLINE</p><h2 id="process-title">Um passo<br><em>de cada vez.</em></h2></div><p>Veja como funciona o percurso antes de marcar um atendimento. Explore as etapas, no seu tempo.</p></div>
+   <div class="process-layout">
+    <div class="process-picture"><img src="lucas-trabalho.jpeg" alt="Lucas Mateus lendo em uma poltrona" width="1067" height="1600" loading="lazy"><div class="picture-caption"><span class="status-dot" aria-hidden="true"></span> Atendimento por videochamada</div></div>
+    <div class="process-interface">
+     <div class="process-tabs" role="tablist" aria-label="Etapas do atendimento">
+      <button role="tab" id="step-tab-1" type="button" aria-controls="step-1" aria-selected="true"><span>1.</span> Contato</button><button role="tab" id="step-tab-2" type="button" aria-controls="step-2" aria-selected="false" tabindex="-1"><span>2.</span> Encontro</button><button role="tab" id="step-tab-3" type="button" aria-controls="step-3" aria-selected="false" tabindex="-1"><span>3.</span> Processo</button>
+     </div>
+     <div class="step-progress" aria-hidden="true"><i></i></div>
+     <div class="process-panels">
+      <article id="step-1" role="tabpanel" tabindex="0" aria-labelledby="step-tab-1"><div class="step-graphic" aria-hidden="true"><i></i><i></i><i></i></div><h3>Primeiro contato</h3><p>Uma conversa inicial pelo WhatsApp para você tirar dúvidas, saber sobre horários, valores e combinar os próximos passos.</p></article>
+      <article id="step-2" role="tabpanel" tabindex="0" aria-labelledby="step-tab-2"><div class="step-graphic g-two" aria-hidden="true"><i></i><i></i><i></i></div><h3>Primeiro encontro</h3><p>O momento de conhecer sua história, esclarecer os combinados e compreender o que você gostaria de trabalhar.</p></article>
+      <article id="step-3" role="tabpanel" tabindex="0" aria-labelledby="step-tab-3"><div class="step-graphic g-three" aria-hidden="true"><i></i><i></i><i></i></div><h3>Construção conjunta</h3><p>O acompanhamento se desenvolve a partir de objetivos compartilhados, considerando suas necessidades e seu ritmo.</p></article>
+     </div>
+     <div class="step-footer"><a href="#contato" class="inline-link">Conversar sobre atendimento ↗</a><div class="step-controls" hidden><button type="button" class="step-prev" aria-label="Etapa anterior">←</button><button type="button" class="step-next" aria-label="Próxima etapa">→</button></div></div>
+    </div>
+   </div>
+  </div>
+ </section>
+ <section class="section faq-section" id="duvidas" aria-labelledby="faq-title">
+  <div class="container faq-layout">
+   <div class="faq-intro"><p class="eyebrow">DÚVIDAS FREQUENTES</p><h2 id="faq-title">Antes de<br><em>começar.</em></h2><p>Informações práticas para você decidir com tranquilidade.</p><div class="faq-search" hidden><label for="search-faq">Buscar uma dúvida</label><div><span aria-hidden="true">⌕</span><input type="search" id="search-faq" placeholder="Ex.: horários, online, CRP" autocomplete="off"></div><p class="search-count" aria-live="polite"></p></div></div>
+   <div class="faq-list">
+    <details><summary>O atendimento é presencial ou online? <span aria-hidden="true">+</span></summary><p>Exclusivamente online. Entre em contato para saber os horários disponíveis e as orientações para a sessão.</p></details>
+    <details><summary>Preciso saber o que dizer na primeira sessão? <span aria-hidden="true">+</span></summary><p>Não é necessário preparar um roteiro. O primeiro encontro é uma oportunidade de conversar e compreender suas necessidades.</p></details>
+    <details><summary>Qual é a abordagem do Lucas? <span aria-hidden="true">+</span></summary><p>Lucas é formado em Psicologia pela UnB e está cursando pós-graduação em Terapias Cognitivo-Comportamentais Contextuais pela PUCPR.</p></details>
+    <details><summary>Como conferir o registro profissional? <span aria-hidden="true">+</span></summary><p>Lucas Mateus da Silva, psicólogo, CRP 01/29651. Consulte o <a href="https://cadastro.cfp.org.br/pesquisa-cn.html" target="_blank" rel="noopener noreferrer">Cadastro Nacional de Profissionais de Psicologia</a>.</p></details>
+    <details><summary>Como saber valores e horários? <span aria-hidden="true">+</span></summary><p>Use os canais de contato para perguntar sobre valores, disponibilidade e os combinados antes de iniciar.</p></details>
+    <details><summary>O site substitui o atendimento clínico? <span aria-hidden="true">+</span></summary><p>Não. As informações são apresentadas para conhecer o profissional e a proposta de trabalho. Elas não substituem avaliação ou acompanhamento psicológico.</p></details>
+    <p class="no-faq" hidden>Nenhuma questão encontrada. Tente outra palavra ou <a href="#contato">entre em contato</a>.</p>
+   </div>
+  </div>
+ </section>
+ <section id="contato" class="section contact-section" aria-labelledby="contact-title">
+  <div class="container">
+   <div class="contact-shell">
+    <div class="contact-ambient" aria-hidden="true"></div>
+    <div class="contact-intro"><p class="eyebrow">CONTATO</p><h2 id="contact-title">O próximo<br>passo é <em>seu.</em></h2><p>Converse para esclarecer dúvidas sobre psicoterapia online, sem precisar compartilhar detalhes pessoais neste site.</p><a class="direct-instagram" href="https://www.instagram.com/lucasmatsi" target="_blank" rel="noopener noreferrer">Instagram · @lucasmatsi <span aria-hidden="true">↗</span></a><div class="contact-id"><strong>Lucas Mateus da Silva</strong><span>Psicólogo · CRP 01/29651</span></div></div>
+    <div class="contact-console">
+     <div class="console-heading"><div><h3>Iniciar uma conversa</h3><p>Prepare uma mensagem para o WhatsApp.</p></div></div>
+     <fieldset><legend>Qual informação procura?</legend>
+      <label><input type="radio" name="purpose" value="horarios" checked><span>Horários e valores</span></label>
+      <label><input type="radio" name="purpose" value="online"><span>Como funciona o atendimento online</span></label>
+      <label><input type="radio" name="purpose" value="inicio"><span>Primeiro atendimento</span></label>
+     </fieldset>
+     <div class="message"><small>Prévia da mensagem</small><p id="message-preview" aria-live="polite">Olá, Lucas! Gostaria de saber mais sobre horários e valores da psicoterapia online.</p></div>
+     <a id="whatsapp" class="primary console-action" href="https://wa.me/5561982977876?text=Ol%C3%A1%2C%20Lucas%21%20Gostaria%20de%20saber%20mais%20sobre%20hor%C3%A1rios%20e%20valores%20da%20psicoterapia%20online." target="_blank" rel="noopener noreferrer">Abrir WhatsApp <span aria-hidden="true">↗</span></a>
+     <p class="console-note">Você revisa e envia a mensagem no WhatsApp. Nada é enviado automaticamente. Este canal é para informações e agendamento, não para emergências ou terapia por mensagens.</p>
+    </div>
+   </div>
+  </div>
+ </section>
+</main>
+<dialog id="visitor-guide" class="visitor-guide" aria-labelledby="guide-title">
+  <div class="guide-top"><span>GUIA DE VISITA</span><button type="button" class="guide-close" aria-label="Fechar guia">×</button></div>
+  <h2 id="guide-title">O que você gostaria de conhecer primeiro?</h2>
+  <p>Escolha um caminho. Nenhuma informação sobre você será solicitada.</p>
+  <div class="guide-paths">
+    <a href="#mapa"><span><strong>Quero conhecer os temas da terapia</strong><small>Explore possíveis caminhos de conversa.</small></span><b aria-hidden="true">↗</b></a>
+    <a href="#sobre"><span><strong>Quero conhecer o Lucas</strong><small>Veja a formação, registro profissional e trajetória.</small></span><b aria-hidden="true">↗</b></a>
+    <a href="#processo"><span><strong>Quero entender como funciona</strong><small>Conheça as etapas do atendimento online.</small></span><b aria-hidden="true">↗</b></a>
+    <a href="#contato"><span><strong>Quero conversar sobre atendimento</strong><small>Receba informações de horários e valores.</small></span><b aria-hidden="true">↗</b></a>
+  </div>
+</dialog>
+<footer class="footer"><div class="container footer-row"><a class="brand" href="#inicio"><span class="brand-symbol" aria-hidden="true"><i></i><i></i><i></i></span><span><strong>Lucas Mateus da Silva</strong><small>Psicólogo · CRP 01/29651</small></span></a><p>Site informativo. Não coleta respostas, dados de saúde ou utiliza rastreadores próprios.</p><a href="#inicio" class="footer-top">Voltar ao início ↑</a></div></footer>
+<a href="#contato" class="floating-contact" aria-label="Ir para contato" hidden><span aria-hidden="true">↗</span> Conversar</a>
+</body>
+</html>
